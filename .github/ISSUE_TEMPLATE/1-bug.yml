@@ -1,0 +1,99 @@
+name: Bug report
+description: Something doesn't work the way it should (no crash).
+title: "[Bug] "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please search the [open issues](https://github.com/VolcanicMG/MapSketch/issues) first, and use the **Crash report** form if the game crashed or froze.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the World Map and enter draw mode (G)
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of MapSketch? Pick all that apply.
+      multiple: true
+      options:
+        - Drawing tools
+        - Selecting & editing
+        - Arrows & bindings
+        - Style panel
+        - Stamps
+        - Visibility & teams
+        - Live sync between players
+        - Showing on the map
+        - Commands & config
+        - Compatibility
+        - Performance
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: map
+    attributes:
+      label: Which map?
+      options:
+        - World Map
+        - Minimap
+        - Both
+        - Not map-specific
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: Where are you playing?
+      description: On a server or LAN, say in the description whether MapSketch is installed on the server too.
+      options:
+        - Singleplayer
+        - Dedicated server
+        - LAN
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MapSketch version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: NeoForge and Xaero's World Map / Minimap versions (and FTB Teams, if installed)
+      placeholder: "NeoForge 21.1.262, Xaero's World Map 1.47.0, Xaero's Minimap 26.6.0, FTB Teams 2101.1.11"
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Modpack or other notable mods
+      description: e.g. a modpack name, Sodium/Embeddium, Distant Horizons, Journeymap, shader packs.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: Paste the relevant part of `logs/latest.log`, or attach the file / a link to a paste site such as mclo.gs.
+      render: shell
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Drag images or a short clip here if they help.
