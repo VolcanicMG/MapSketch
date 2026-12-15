@@ -74,9 +74,24 @@ body:
     validations:
       required: true
   - type: input
+    id: mc
+    attributes:
+      label: Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Mod loader
+      options:
+        - NeoForge
+    validations:
+      required: true
+  - type: input
     id: versions
     attributes:
-      label: NeoForge and Xaero's World Map / Minimap versions (and FTB Teams, if installed)
+      label: Loader and Xaero's World Map / Minimap versions (and FTB Teams, if installed)
       placeholder: "NeoForge 21.1.262, Xaero's World Map 1.47.0, Xaero's Minimap 26.6.0, FTB Teams 2101.1.11"
     validations:
       required: true
